@@ -1,0 +1,16 @@
+{
+  "name": "db",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/pg": "^8.20.0",
+    "@types/redis": "^4.0.11",
+    "pg": "^8.21.0",
+    "redis": "^5.12.1"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
